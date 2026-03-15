@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Hongyu Zhang
 
-<!--
-**Hongyu-Zhang-Harry/Hongyu-Zhang-Harry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Mathematics student at the University of Waterloo interested in Actuarial Science, Risk Management, and Data Analysis.
 
-Here are some ideas to get you started:
+## Currently Working On
+- Building technical skills in Python, Excel, and VBA
+- Preparing for actuarial and analytical co-op opportunities
+- Developing projects related to math, risk, and finance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Actuarial Science
+- Risk Management
+- Data Analysis
+- Python
+- Excel / VBA
+- Mathematics
